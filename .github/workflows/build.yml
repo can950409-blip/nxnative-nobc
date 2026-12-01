@@ -333,6 +333,7 @@ jobs:
         with:
           name: bubsy-4d-build-logs
           path: |
+            ${{ runner.temp }}/bubsy4d-build.log
             ${{ runner.temp }}/bubsy4d/*_build/logs/**
             ${{ runner.temp }}/bubsy4d/*_build/profile/**
           if-no-files-found: warn
