@@ -49,7 +49,7 @@ jobs:
       - name: Free unused build caches
         run: |
           set -euo pipefail
-          brew cleanup -s -f || true
+          brew cleanup -s || true
           "$RUNNER_TEMP/nx-venv/bin/python" -m pip cache purge || true
           rm -rf "$HOME/Library/Developer/Xcode/DerivedData"
           echo "Disk space after cleanup:"
